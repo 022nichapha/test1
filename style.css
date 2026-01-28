@@ -1,0 +1,214 @@
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #6368c4, #8e54e9);
+  color: #333;
+}
+:root {
+  --main-gradient: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  --green-gradient: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+  --dark-bg: #0e0d0d;
+  --card-shadow: 0 10px 30px rgba(7, 1, 1, 0.08);
+}
+
+body {
+  font-family: "Sarabun", sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  color: #444;
+}
+
+.card {
+  text-align: center;
+  cursor: pointer;
+  background: var(--main-gradient);
+  padding: 8px;
+  border-radius: 20px;
+  margin: 2%;
+  box-shadow: var(--card-shadow);
+}
+
+.card2 {
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 1px;
+    text-align: center;
+    cursor: pointer;
+    background: var(--main-gradient);
+    padding: 1px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    margin: 0%;
+    box-shadow: var(--card-shadow);
+    max-width: 1000px;
+}
+.grade-card{
+    max-width: 1000px;
+}
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Profile Card Styling */
+.profile-gradient-border {
+  cursor: pointer;
+  background: var(--main-gradient);
+  padding: 8px;
+  border-radius: 30px;
+  box-shadow: var(--card-shadow);
+  margin: 4%;
+  
+}
+
+.profile-content {
+  background: rgb(233, 228, 228);
+  border-radius: 25px;
+  display: flex;
+  justify-content: flex;
+  padding: 20px;
+  align-items: center;
+  position: relative;
+}
+
+.profile-img {
+  float: right;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  margin-right: 30px;
+  }
+
+.profile-info h1 {
+  margin: 0;
+  color: #303a3d;
+  font-size: 1.8rem;
+}
+.status-badge {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  padding: 5px 15px;
+  border: 1px solid #4facfe;
+  border-radius: 20px;
+  color: #4facfe;
+}
+
+/* Grade Grid Styling */
+.grade-section {
+  margin-top: px;
+}
+.section-title {
+  color: #4f5e62;
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+}
+
+.grade-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-bottom: 20px;
+}
+
+.grade-card {
+  margin: 7%;
+  background: rgb(207, 190, 190);
+  padding: 2px;
+  border-radius: 20px;
+  box-shadow: var(--card-shadow);
+  text-align: center;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.grade-card:hover {
+  transform: translateY(-10px);
+}
+
+.gpa-display {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #ec0505;
+  margin: 44px 20;
+}
+
+.card-footer-line {
+  height: 8px;
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+.card-footer-line.blue {
+  background: var(--main-gradient);
+}
+.card-footer-line.green {
+  background: var(--green-gradient);
+}
+
+.view-btn {
+  background: #4facfe;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 15px;
+  cursor: pointer;
+  text-transform: lowercase;
+}
+
+/* GPAX Area Styling */
+.gpax-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.gpax-card {
+  padding: 30px;
+  border-radius: 25px;
+  color: white;
+  box-shadow: var(--card-shadow);
+}
+
+.gpax-card.dark {
+  background: var(--dark-bg);
+}
+.gpax-card.gradient {
+  text-align: center;
+  cursor: pointer;
+  background: var(--green-gradient);
+  position: relative;
+}
+.view-btn.white {
+  background: white;
+  color: #38f9d7;
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+}
+
+/* Modal Styling */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: rgb(249, 247, 247);
+  padding: 40px;
+  border-radius: 25px;
+  width: 90%;
+  max-width: 450px;
+}
